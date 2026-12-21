@@ -1,4 +1,6 @@
 import Navbar from "@/components/layout/Navbar";
+import Hero from "@/components/sections/Hero";
+import About from "@/components/sections/About";
 
 export default function Home() {
   return (
@@ -6,7 +8,8 @@ export default function Home() {
       <Navbar />
 
       <main id="home" className="min-h-screen">
-        {/* Portfolio sections will be added here */}
+        <Hero />
+        <About />
       </main>
     </>
   );
