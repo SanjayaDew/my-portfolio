@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
+/* GLOBAL DESIGN TOKENS */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+
+  /* Backgrounds */
+  --background: #090b09;
+  --surface: #111511;
+  --surface-card: #171c17;
+
+  /* Text */
+  --foreground: #f2f3ee;
+  --muted: #a1a69d;
+
+  /* Accent */
+  --accent: #c5f36b;
+
+  /* Borders */
+  --border: rgba(255, 255, 255, 0.1);
 }
+
+/* TAILWIND THEME */
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-card: var(--surface-card);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+
+  --font-heading: var(--font-space-grotesk);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* BASE STYLES */
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), sans-serif;
 }
