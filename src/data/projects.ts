@@ -92,7 +92,7 @@ export const projects: Project[] = [
       "An outdoor travel safety application designed for group hiking, camping and travel activities.",
     description:
       "TravelTrack is a mobile application developed to improve safety and coordination during outdoor activities, particularly when travellers become separated or face communication challenges. The application incorporates GPS tracking, safe-radius monitoring, offline SOS alerts and group communication features.",
-    thumbnail: "/images/projects/Project_03/Project_03_Image_01.jpg",
+    thumbnail: "/images/projects/Project_03/Project_03_Image_03.jpg",
     technologies: [
       "React Native",
       "JavaScript",
@@ -124,6 +124,11 @@ export const projects: Project[] = [
         alt: "TravelTrack mobile application",
       },
       {
+        type: "video",
+        src: "/images/projects/Project_03/Project_03_Video_01.mp4",
+        alt: "TravelTrack application demonstration",
+      },
+      {
         type: "image",
         src: "/images/projects/Project_03/Project_03_Image_02.jpg",
         alt: "TravelTrack application interface",
@@ -143,7 +148,7 @@ export const projects: Project[] = [
       "A mobile bus seat reservation experience designed for intercity travel in Sri Lanka.",
     description:
       "Designed an interactive mobile application concept to simplify intercity bus reservations. The project explores the complete passenger journey, including route discovery, bus service comparison, seat selection, booking management and digital tickets.",
-    thumbnail: "/images/projects/Project_04/Project_04_Image_01.jpeg",
+    thumbnail: "/images/projects/Project_04/Project_04_Image_01.png",
     technologies: ["Figma", "FigJam"],
     features: [
       "User research and UX design",
@@ -157,12 +162,22 @@ export const projects: Project[] = [
     gallery: [
       {
         type: "image",
-        src: "/images/projects/Project_04/Project_04_Image_01.jpeg",
+        src: "/images/projects/Project_04/Project_04_Image_01.png",
         alt: "BUSGO mobile application design",
       },
       {
         type: "image",
-        src: "/images/projects/Project_04/Project_04_Image_02.jpeg",
+        src: "/images/projects/Project_04/Project_04_Image_02.png",
+        alt: "BUSGO interface design",
+      },
+      {
+        type: "image",
+        src: "/images/projects/Project_04/Project_04_Image_03.png",
+        alt: "BUSGO interface design",
+      },
+      {
+        type: "image",
+        src: "/images/projects/Project_04/Project_04_Image_04.png",
         alt: "BUSGO interface design",
       },
     ],

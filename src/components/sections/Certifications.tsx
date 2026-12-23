@@ -22,7 +22,7 @@ const certifications: Certification[] = [
     institution: "IBM / Coursera",
     year: "2026",
     image: "/images/certificates/generative-ai-essentials.png",
-    verificationUrl: "https://example.com/verify-generative-ai",
+    verificationUrl: "https://www.coursera.org/account/accomplishments/verify/YDPZJ1G4UTY1",
   },
   {
     title: "Python Master Course",
@@ -30,8 +30,8 @@ const certifications: Certification[] = [
     institution: "Epic Learn Institute",
     year: "2026",
     image: "/images/certificates/python-master-course.png",
-    verificationUrl: "https://example.com/verify-python",
-    verificationCode: "PYTHON-2026-XXXX",
+    verificationUrl: "https://verify.epiclearneducation.com/",
+    verificationCode: "ELC2026063997",
   },
   {
     title: "Diploma in English",
@@ -39,8 +39,8 @@ const certifications: Certification[] = [
     institution: "LPEC Campus",
     year: "2025",
     image: "/images/certificates/diploma-in-english.png",
-    verificationUrl: "https://example.com/verify-english",
-    verificationCode: "LPEC-2025-XXXX",
+    verificationUrl: "",
+    verificationCode: "",
   },
   {
     title: "Python Programming",
@@ -49,7 +49,7 @@ const certifications: Certification[] = [
     year: "2026",
     image: "/images/certificates/python-programming-uom.png",
     verificationUrl: "https://open.uom.lk/verify",
-    verificationCode: "YQCdMYIY3m",
+    verificationCode: "YQCdMYlY3m",
   },
   {
     title: "Python for Beginners",
