@@ -48,7 +48,7 @@ export default function Projects() {
   }, []);
 
   return (
-    <section id="projects" className="scroll-mt-24 py-24 sm:py-28 lg:py-32">
+    <section id="projects" className="scroll-mt-24 py-24 sm:py-28 lg:py-6">
       <div className="mx-auto w-full max-w-[1480px] px-6 md:px-10">
         {/* Section Heading */}
         <motion.div
@@ -63,14 +63,9 @@ export default function Projects() {
           </span>
 
           <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
-            <h2 className="font-heading text-foreground max-w-3xl text-4xl leading-tight font-semibold sm:text-5xl lg:text-6xl">
+            <h2 className="font-heading text-foreground text-4xl leading-tight font-semibold sm:text-5xl lg:text-6xl">
               Projects that bring <span className="text-accent">ideas to life.</span>
             </h2>
-
-            <p className="text-muted max-w-md text-sm leading-7 sm:text-base">
-              A collection of digital products, applications and creative work built through
-              development, design and experimentation.
-            </p>
           </div>
         </motion.div>
 

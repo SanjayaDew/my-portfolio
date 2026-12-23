@@ -96,15 +96,13 @@ export default function Contact() {
             GET IN TOUCH
           </p>
 
-          <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+          <div className="flex flex-col gap-5">
             <h2 className="font-heading text-foreground text-4xl leading-tight font-semibold tracking-tight sm:text-5xl lg:text-6xl">
-              Let&apos;s build
-              <br />
-              something meaningful
+              Let&apos;s build something meaningful
               <span className="text-accent">.</span>
             </h2>
 
-            <p className="text-muted max-w-sm text-sm leading-7 lg:justify-self-end">
+            <p className="text-muted text-sm leading-7 lg:justify-self-end">
               Have an opportunity, an interesting project, or just want to connect? I&apos;d be
               happy to hear from you.
             </p>
@@ -112,20 +110,18 @@ export default function Contact() {
         </motion.div>
 
         {/* Contact Content */}
-        <div className="grid items-stretch gap-8 lg:grid-cols-2 lg:gap-10">
-          {/* Contact Information */}
-
+        <div className="grid w-full min-w-0 grid-cols-1 items-stretch gap-8 lg:grid-cols-2 lg:gap-10">
           {/* Contact Information */}
           <motion.div
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6 }}
-            className="border-border bg-surface-card flex flex-col justify-between rounded-2xl border p-6 sm:p-8"
+            className="border-border bg-surface-card flex w-full min-w-0 flex-col rounded-2xl border p-5 sm:p-8"
           >
             <div>
               {/* Introduction */}
-              <div className="mb-10">
+              <div className="mb-8 sm:mb-10">
                 <p className="text-accent mb-3 font-mono text-xs tracking-[0.2em]">
                   LET&apos;S CONNECT
                 </p>
@@ -185,7 +181,7 @@ export default function Contact() {
             </div>
 
             {/* Closing Message */}
-            <div className="border-border mt-10 border-t pt-6">
+            <div className="border-border mt-8 border-t pt-6 sm:mt-10">
               <p className="text-foreground text-sm font-medium">
                 Let&apos;s create something great together.
               </p>
@@ -203,7 +199,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6, delay: 0.15 }}
-            className="border-border bg-surface-card rounded-2xl border p-6 sm:p-8"
+            className="border-border bg-surface-card w-full min-w-0 rounded-2xl border p-5 sm:p-8"
           >
             <div className="mb-8">
               <p className="text-foreground text-xl font-semibold">Send me a message</p>
@@ -213,7 +209,7 @@ export default function Contact() {
               </p>
             </div>
 
-            <form onSubmit={handleSubmit} className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
               {/* Full Name */}
               <div>
                 <label htmlFor="name" className="text-foreground mb-2 block text-sm font-medium">

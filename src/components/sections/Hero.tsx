@@ -40,7 +40,7 @@ export default function Hero() {
       id="home"
       className="bg-background relative flex min-h-[calc(100svh-80px)] items-center overflow-hidden"
     >
-      <div className="mx-auto grid w-full max-w-[1480px] items-center gap-12 px-6 py-16 md:px-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-8 lg:py-10">
+      <div className="mx-auto grid w-full max-w-[1480px] items-center gap-12 px-6 py-16 md:px-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-8 lg:py-5">
         {/* LEFT CONTENT */}
         <motion.div
           className="relative z-10 flex flex-col items-start"
@@ -107,15 +107,16 @@ export default function Hero() {
             </motion.a>
 
             <motion.a
-              href="#contact"
+              href="/cv/Sanjaya-Dewinda-CV.pdf"
+              download="Sanjaya-Dewinda-CV.pdf"
               whileHover={shouldReduceMotion ? undefined : { y: -4 }}
               whileTap={shouldReduceMotion ? undefined : { scale: 0.97 }}
               transition={{ duration: 0.2 }}
               className="group border-border text-foreground hover:border-accent hover:text-accent inline-flex w-full items-center justify-center gap-3 rounded-md border px-5 py-4 font-sans text-sm font-medium transition-colors duration-300 min-[380px]:flex-1 sm:w-auto sm:flex-none"
             >
-              Let's connect
-              <span className="text-lg transition-transform duration-300 group-hover:translate-x-1 min-[320px]:hidden sm:inline">
-                →
+              Download CV
+              <span className="text-lg transition-transform duration-300 group-hover:translate-y-1">
+                ↓
               </span>
             </motion.a>
           </motion.div>
@@ -127,7 +128,7 @@ export default function Hero() {
 
           {/* Profile Image */}
           <motion.div
-            className="relative z-10 aspect-[4/5] w-[78%]"
+            className="relative z-10 aspect-[4/5] w-[88%]"
             initial={
               shouldReduceMotion
                 ? false
@@ -159,8 +160,9 @@ export default function Hero() {
           </motion.div>
 
           {/* Floating Information Card */}
+
           <motion.div
-            className="border-border bg-surface-card/95 absolute bottom-[-5%] left-0 z-20 flex items-center gap-4 rounded-xl border p-4 shadow-2xl backdrop-blur-md sm:bottom-[13%] sm:left-[-3%]"
+            className="absolute bottom-[-5%] left-0 z-20 sm:bottom-[5%] sm:left-[-3%]"
             animate={shouldReduceMotion ? undefined : { y: [0, -10, 0] }}
             transition={{
               duration: 5,
@@ -168,21 +170,27 @@ export default function Hero() {
               ease: "easeInOut",
             }}
           >
-            <div className="bg-accent/10 text-accent flex h-11 w-11 items-center justify-center rounded-lg font-mono text-xl">
-              {"</>"}
+            <div className="border-light-card border-border bg-surface-card/95 relative flex items-center gap-4 overflow-hidden rounded-xl border p-4 shadow-2xl backdrop-blur-md">
+              <span aria-hidden="true" className="border-light-dot" />
+              {/* Animated Border Light */}
+              {!shouldReduceMotion && <span aria-hidden="true" className="hero-card-light" />}
+
+              <div className="bg-accent/10 text-accent relative z-10 flex h-11 w-11 items-center justify-center rounded-lg font-mono text-xl">
+                {"</>"}
+              </div>
+
+              <div className="relative z-10">
+                <p className="text-foreground font-sans text-sm font-semibold">
+                  Designing & building digital products.
+                </p>
+
+                <p className="text-muted mt-1 font-mono text-[9px] tracking-[0.15em]">
+                  DESIGN · DEVELOP · REFINE
+                </p>
+              </div>
+
+              <span className="text-accent relative z-10 ml-2 text-lg">↗</span>
             </div>
-
-            <div>
-              <p className="text-foreground font-sans text-sm font-semibold">
-                Designing & building digital products.
-              </p>
-
-              <p className="text-muted mt-1 font-mono text-[9px] tracking-[0.15em]">
-                DESIGN · DEVELOP · REFINE
-              </p>
-            </div>
-
-            <span className="text-accent ml-2 text-lg">↗</span>
           </motion.div>
 
           {/* Bottom Technical Labels */}

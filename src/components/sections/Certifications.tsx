@@ -42,6 +42,24 @@ const certifications: Certification[] = [
     verificationUrl: "https://example.com/verify-english",
     verificationCode: "LPEC-2025-XXXX",
   },
+  {
+    title: "Python Programming",
+    description: "Python programming",
+    institution: "Centre for Open & Distance Learning (CODL), University of Moratuwa",
+    year: "2026",
+    image: "/images/certificates/python-programming-uom.png",
+    verificationUrl: "https://open.uom.lk/verify",
+    verificationCode: "YQCdMYIY3m",
+  },
+  {
+    title: "Python for Beginners",
+    description: "Python programming fundamentals",
+    institution: "Centre for Open & Distance Learning (CODL), University of Moratuwa",
+    year: "2026",
+    image: "/images/certificates/python-for-beginners-uom.png",
+    verificationUrl: "https://open.uom.lk/verify",
+    verificationCode: "Fc3lz3CvPK",
+  },
 ];
 
 export default function Certifications() {
@@ -68,7 +86,7 @@ export default function Certifications() {
   };
 
   return (
-    <section id="certifications" className="relative overflow-hidden py-20 sm:py-24">
+    <section id="certifications" className="relative overflow-hidden py-20 sm:py-4">
       <div className="mx-auto w-full max-w-[1480px] px-6 md:px-10">
         {/* Section Heading */}
         <motion.div

@@ -48,3 +48,49 @@ body {
   color: var(--foreground);
   font-family: var(--font-inter), sans-serif;
 }
+
+/* Reusable Travelling Border Light */
+.border-light-card {
+  --light-color: #c5f36b;
+  --light-duration: 7s;
+  --light-radius: 24px;
+  --light-size: 7px;
+
+  position: relative;
+  isolation: isolate;
+}
+
+.border-light-dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  width: var(--light-size);
+  height: var(--light-size);
+  border-radius: 50%;
+  background: var(--light-color);
+  box-shadow:
+    0 0 6px 2px color-mix(in srgb, var(--light-color), transparent 20%),
+    0 0 14px 4px color-mix(in srgb, var(--light-color), transparent 55%);
+  pointer-events: none;
+  offset-path: inset(1px round var(--light-radius));
+  offset-distance: 0%;
+  animation: border-light-travel var(--light-duration) linear infinite;
+}
+
+@keyframes border-light-travel {
+  from {
+    offset-distance: 0%;
+  }
+
+  to {
+    offset-distance: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .border-light-dot {
+    animation: none;
+    display: none;
+  }
+}

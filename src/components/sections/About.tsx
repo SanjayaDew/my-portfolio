@@ -58,7 +58,7 @@ export default function About() {
   };
 
   return (
-    <section id="about" className="relative overflow-hidden py-24 sm:py-28 lg:py-32">
+    <section id="about" className="relative overflow-hidden py-24 sm:py-28 lg:pt-32">
       <div className="mx-auto w-full max-w-[1480px] px-6 md:px-10">
         {/* SECTION HEADING */}
         <motion.div
@@ -66,7 +66,7 @@ export default function About() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.3 }}
-          className="mb-14 lg:mb-20"
+          className="mb-14 lg:mb-10"
         >
           <motion.h2
             variants={itemVariants}
@@ -94,7 +94,7 @@ export default function About() {
               functionality and technology.
             </motion.h3>
 
-            <div className="border-border mt-10 flex flex-col gap-4 border-t pt-4">
+            <div className="border-border mt-5 flex flex-col gap-4 border-t pt-4">
               <motion.p variants={itemVariants} className="text-muted text-base leading-relaxed">
                 I enjoy turning ideas into practical solutions, exploring new technologies and
                 finding better ways to solve problems through software.
@@ -141,12 +141,19 @@ export default function About() {
             }}
             className="relative"
           >
-            <div className="border-border bg-surface-card relative overflow-hidden rounded-3xl border p-7 sm:p-9">
+            <div className="border-light-card border-border bg-surface-card relative overflow-hidden rounded-3xl border p-7 sm:p-9">
+              <span aria-hidden="true" className="border-light-dot" />
+              {/* Animated Border Light */}
+              {!shouldReduceMotion && (
+                <span aria-hidden="true" className="education-border-light" />
+              )}
               {/* DECORATIVE GPA */}
               <span
                 aria-hidden="true"
                 className="text-foreground/[0.08] font-heading pointer-events-none absolute -top-12 right-3 text-[9rem] leading-none font-bold"
-              ></span>
+              >
+                BICT
+              </span>
 
               {/* EDUCATION ICON */}
               <div className="text-accent bg-accent/10 relative mb-7 flex h-11 w-11 items-center justify-center rounded-xl">
