@@ -239,6 +239,41 @@ export const projects: Project[] = [
         src: "/images/projects/Project_05/Project_05_Image_02.jpeg",
         alt: "SadaLiya Construction website interface",
       },
+      {
+        type: "image",
+        src: "/images/projects/Project_05/Project_05_Image_03.jpeg",
+        alt: "SadaLiya Construction website interface",
+      },
+      {
+        type: "image",
+        src: "/images/projects/Project_05/Project_05_Image_04.png",
+        alt: "SadaLiya Construction website interface",
+      },
+      {
+        type: "image",
+        src: "/images/projects/Project_05/Project_05_Image_05.png",
+        alt: "SadaLiya Construction website interface",
+      },
+      {
+        type: "image",
+        src: "/images/projects/Project_05/Project_05_Image_06.png",
+        alt: "SadaLiya Construction website interface",
+      },
+      {
+        type: "image",
+        src: "/images/projects/Project_05/Project_05_Image_07.png",
+        alt: "SadaLiya Construction website interface",
+      },
+      {
+        type: "image",
+        src: "/images/projects/Project_05/Project_05_Image_08.png",
+        alt: "SadaLiya Construction website interface",
+      },
+      {
+        type: "image",
+        src: "/images/projects/Project_05/Project_05_Image_09.png",
+        alt: "SadaLiya Construction website interface",
+      },
     ],
     links: [
       {
